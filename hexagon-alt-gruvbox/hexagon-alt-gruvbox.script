@@ -25,6 +25,12 @@ answer = null;
 // Message
 message = null;
 
+// Shared viewport across displays, filled by update_shared_view() below.
+// It MUST exist at top level: plymouth script auto-creates variables first
+// written inside a function in that function's local scope, so they vanish
+// on return and every reader sees #NULL.
+shared = [];
+
 // Password prompt
 bullets = null;
 prompt = null;
